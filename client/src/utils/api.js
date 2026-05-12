@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'https://travel-booking-backend.onrender.com/api',
+  baseURL: 'https://travel-booking-backend-cozp.onrender.com/api',
 });
 
 // Attach JWT token to every request automatically
